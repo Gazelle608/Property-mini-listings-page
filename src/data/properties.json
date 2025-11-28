@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Seaside Villa",
+    "location": "Camps Bay, Cape Town",
+    "price": 2500,
+    "type": "Villa",
+    "image": "https://i.pinimg.com/1200x/b1/16/08/b1160840a4b0d64f4d50c6512c2728c7.jpg",
+    "available": true,
+    "guests": 6,
+    "bedrooms": 3,
+    "bathrooms": 2
+  },
+  {
+    "id": 2,
+    "title": "City Apartment",
+    "location": "City Bowl, Cape Town",
+    "price": 1200,
+    "type": "Apartment",
+    "image": "https://i.pinimg.com/1200x/c2/dd/64/c2dd64314973895ab64f773dd6ce1e15.jpg",
+    "available": true,
+    "guests": 2,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  {
+    "id": 3,
+    "title": "Mountain Retreat",
+    "location": "Table Mountain, Cape Town",
+    "price": 1800,
+    "type": "Cabin",
+    "image": "https://i.pinimg.com/1200x/3e/33/52/3e33528c3a3b29eda603176716c2de01.jpg",
+    "available": false,
+    "guests": 4,
+    "bedrooms": 2,
+    "bathrooms": 1
+  },
+  {
+    "id": 4,
+    "title": "Luxury Penthouse",
+    "location": "Waterfront, Cape Town",
+    "price": 3500,
+    "type": "Penthouse",
+    "image": "https://i.pinimg.com/1200x/7b/a4/76/7ba47612d36aea2085872384c58bd684.jpg",
+    "available": true,
+    "guests": 4,
+    "bedrooms": 2,
+    "bathrooms": 2
+  },
+  {
+    "id": 5,
+    "title": "Garden Cottage",
+    "location": "Constantia, Cape Town",
+    "price": 900,
+    "type": "Cottage",
+    "image": "https://i.pinimg.com/1200x/09/54/50/0954504d1d6ca00d1c00ce3ecc4c6303.jpg",
+    "available": true,
+    "guests": 2,
+    "bedrooms": 1,
+    "bathrooms": 1
+  },
+  {
+    "id": 6,
+    "title": "Beach House",
+    "location": "Bloubergstrand, Cape Town",
+    "price": 2800,
+    "type": "House",
+    "image": "https://i.pinimg.com/736x/27/93/9a/27939aa092945a3c31209577b1e07798.jpg",
+    "available": true,
+    "guests": 8,
+    "bedrooms": 4,
+    "bathrooms": 3
+  }
+]
